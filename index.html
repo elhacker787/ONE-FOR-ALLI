@@ -1,0 +1,102 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One for allí</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dark-mode">
+  <header>
+    <div class="logo">1️⃣ ONEFORALLÍ</div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#categorias">Categorías</a></li>
+        <li><a href="#top">Top</a></li>
+        <li><a href="#ultimas">Últimas Descargas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><button id="ajustes-btn">⚙️ Ajustes</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="buscador">
+    <input type="text" placeholder="Buscar..." />
+  </section>
+
+  <section id="categorias">
+    <h2>Categorías</h2>
+    <div class="categorias-grid">
+      <div>🤖 Apps Android</div>
+      <div>🎮 Juegos PC</div>
+      <div>🎵 Música</div>
+      <div>🎬 Películas</div>
+      <div>📄 Documentos</div>
+      <div>📦 Otro</div>
+    </div>
+  </section>
+
+  <section id="top">
+    <h2>Top Descargas</h2>
+    <div class="downloads-grid">
+      <div class="card">
+        <h3>App Android Pro</h3>
+        <p>Herramienta de productividad</p>
+        <a href="https://www.mediafire.com/file/ejemplo1/app.apk/file" target="_blank">Descargar</a>
+      </div>
+      <div class="card">
+        <h3>Juego Aventura X</h3>
+        <p>Juego de acción para PC</p>
+        <a href="https://www.mediafire.com/file/ejemplo2/game.zip/file" target="_blank">Descargar</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="ultimas">
+    <h2>Últimas Descargas</h2>
+    <div class="downloads-grid">
+      <div class="card">
+        <h3>Album Hits 2024</h3>
+        <p>MP3 - Colección de éxitos</p>
+        <a href="https://www.mediafire.com/file/ejemplo3/music.mp3/file" target="_blank">Descargar</a>
+      </div>
+      <div class="card">
+        <h3>Película Épica</h3>
+        <p>Ciencia ficción HD</p>
+        <a href="https://www.mediafire.com/file/ejemplo4/movie.mp4/file" target="_blank">Descargar</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Facebook: <a href="https://www.facebook.com/renato.salazar" target="_blank">Renato Salazar</a></p>
+  </section>
+
+  <section id="ajustes" class="hidden">
+    <h2>Ajustes</h2>
+    <label for="idioma">Idioma:</label>
+    <select id="idioma">
+      <option>Español</option>
+      <option>Inglés</option>
+      <option>Portugués</option>
+      <option>Chino</option>
+      <option>Japonés</option>
+      <option>Alemán</option>
+      <option>Italiano</option>
+      <option>Francés</option>
+      <option>Catalán</option>
+    </select>
+    <br />
+    <button id="modo-btn">Cambiar modo</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 One for allí. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
